@@ -1,4 +1,4 @@
-FROM golang:1.27.4-trixie
+FROM golang:1.27.5-trixie
 
 RUN set -eux; \
 	apt-get install --update -y --no-install-recommends \
